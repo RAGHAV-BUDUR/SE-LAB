@@ -17,7 +17,7 @@
 | **Lab 4** | Autonomous Game Refactoring | [SELAB4/](SELAB4/) (Frogger) | Complete |
 | **Lab 5** | Static Code Analysis & Remediation | [SELAB5/](SELAB5/) \| [Lab 5 PDF Report](SELAB5/Lab5_Static_Code_Analysis_Report.pdf) | Complete (10.00/10 Pylint, 0 Bandit, 0 Flake8) |
 | **Lab 6** | Code & Branch Coverage Analysis | [SELAB6/](SELAB6/) \| [Lab 6 PDF Report](SELAB6/Lab6_Code_and_Branch_Coverage_Report.pdf) | Complete (100% Line, 100% Branch Coverage) |
-| **Lab 7** | Property-Based Fuzz Testing with Hypothesis | [lab 7/](<lab 7/>) \| [Lab 7 PDF Report](<lab 7/Lab7_Fuzz_Testing_Report.pdf>) | Complete (100% Coverage, 8/8 Tests Passing) |
+| **Lab 7** | Property-Based Fuzz Testing with Hypothesis | [SELAB7/](SELAB7/) \| [Lab 7 PDF Report](SELAB7/Lab7_Fuzz_Testing_Report.pdf) | Complete (100% Coverage, 8/8 Tests Passing) |
 
 ---
 
@@ -52,4 +52,4 @@
   - CLI pipeline and `__main__` entrypoint verification
 - **Coverage Metrics:** **100% Statement Coverage (29/29 stmts)** & **100% Branch Coverage (4/4 branches)**
 - **Test Results:** **8/8 tests passed** in 3.19s
-- **Full Report:** [Lab 7 Report (PDF)](<lab 7/Lab7_Fuzz_Testing_Report.pdf>)
+- **Full Report:** [Lab 7 Report (PDF)](SELAB7/Lab7_Fuzz_Testing_Report.pdf)

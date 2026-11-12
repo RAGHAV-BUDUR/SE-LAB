@@ -25,7 +25,7 @@ In this laboratory exercise:
 ## 2. File Structure
 
 ```text
-lab 7/
+SELAB7/
 ├── processor.py                            # Module under test (water utility input processor)
 ├── test_processor.py                       # Hypothesis fuzz test suite (completed)
 ├── FuzzTest_PES1UG23AM225_processor.py     # SRN-tagged submission test suite
