@@ -1,5 +1,7 @@
 # Software Engineering Laboratory (SE-LAB)
 
+See the [implementation guide](docs/IMPLEMENTATION.md) for the file structure and a walkthrough of the code.
+
 **Student Name:** Raghav Budur  
 **SRN:** PES1UG23AM225  
 **Course:** Software Engineering Lab (SE Lab)  
